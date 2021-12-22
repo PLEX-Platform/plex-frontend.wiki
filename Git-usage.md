@@ -1,1 +1,10 @@
-placeholder
+With our project we've settled on maintaining a [Feature Branch Workflow](https://www.atlassian.com/git/tutorials/comparing-workflows/feature-branch-workflow)
+
+This means that we use a main branch, development branch and feature branches. 
+Per featuree a new branch is created, when this feature is finished it will be merged back into the development branch. 
+
+This causes the commit graph to become easy to read and trace as well as the use of pull requests leads to a more thoroughly inspected development. 
+Once the feature is checked and ready to be merged it will be merged back into the development. 
+
+There will be more merge conflicts to be resolved as a downside, but the work is checked more often and thoroughly so it'll minimize the risks. 
+Merge conflicts also aren't a bad thing, it's just a consequence of having changes.
