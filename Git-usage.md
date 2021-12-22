@@ -10,3 +10,5 @@ There will be more merge conflicts to be resolved as a downside, but the work is
 Merge conflicts also aren't a bad thing, it's just a consequence of having changes.
 
 It also lets us work seperately on features without interrupting eachother or causing issues along the way while creating these features. 
+
+We would highly recommend that you continue practicing this workflow while you work on this project. 
