@@ -2,8 +2,11 @@
 These installations follow the most conventional ways to install the tools supplied by the respective organisations. The ability to install them through package managers like __brew__ _for macOS_ or __WinGet__ _for windows_ do exist but for simplicity's sake, we won't discuss them in this guide. 
 
 Dependency:
-- Angular2 (V12.0.0)
-- Bootstrap 4
+- NodeJs 12.0 Node packagemanager
+- Angular2 (V12.0.0) Frontend framework.
+> Karma (6.3.0) Included in the Angular install. Test Suite.
+- Bootstrap 4 UI framework.
+
 
 
 ## Node.JS/npm ###
