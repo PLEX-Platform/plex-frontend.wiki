@@ -1,7 +1,8 @@
 Run environment
 
 Open terminal and cd into the directory of the PLEX frontend project. 
-When you're in the directory, run the command: ng serve. 
+When you're in the directory, run the command: 
+ng serve. 
 This will run the application locally and you can look at it using the browser. 
 
 
