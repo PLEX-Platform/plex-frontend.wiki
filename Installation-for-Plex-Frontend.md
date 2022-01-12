@@ -1,6 +1,11 @@
 # Installation # 
 These installations follow the most conventional ways to install the tools supplied by the respective organisations. The ability to install them through package managers like __brew__ _for macOS_ or __WinGet__ _for windows_ do exist but for simplicity's sake, we won't discuss them in this guide. 
 
+Dependency:
+- Angular2 (V12.0.0)
+- Bootstrap 4
+
+
 ## Node.JS/npm ###
 <details>
 <summary>
