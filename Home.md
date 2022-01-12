@@ -4,12 +4,9 @@ During their studies FHICT students will work on multiple group projects. The se
 
 The purpose of plex is to simplify this process for both the student and teacher by centralizing and automating this process. Plex should help reduce the workload of the semester owner aswell as provide a more user friendly experience for the students.
 
-## Get started with developing
 
-* <a href="https://github.com/PLEX-Platform/plex-backend/wiki/Getting-Started">Getting Started</a>
-
-## Dependecies
-* <a href="https://github.com/PLEX-Platform/plex-backend/wiki/Dependecies">All the frameworks and libraries that are being used in the project</a>
+## Dependecies & installation
+* <a href="https://github.com/PLEX-Platform/plex-frontend/wiki/Installation-for-Plex-Frontend">Installation guide including dependencies</a>
 
 ## Git usage
 * <a href="https://github.com/PLEX-Platform/plex-backend/wiki/Git-usage">General rules for using this repository</a>
