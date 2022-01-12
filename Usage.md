@@ -1,5 +1,10 @@
 Run environment
 
-Go to the directory of the project and run the command: ng serve
+Open terminal and cd into the directory of the PLEX frontend project. 
+When you're in the directory, run the command: ng serve. 
+This will run the application locally and you can look at it using the browser. 
 
-Run the docker for backend functionality.
+
+Run the docker for dex backend functionality.
+Follow the DEX steps in order to get docker to work.
+https://github.com/DigitalExcellence/dex-backend/wiki/Getting-Started#setup-with-docker
